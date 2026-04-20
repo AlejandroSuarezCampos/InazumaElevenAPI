@@ -1,9 +1,20 @@
 # InazumaElevenAPI
 
-Disclaimer
+## About
 
-This project is a fan-made, unofficial API for the Inazuma Eleven community.
+This project aims to provide structured access to publicly available Inazuma Eleven character data for developers and fans.
 
-It is not affiliated with LEVEL-5.
+## Disclaimer
 
-The data used is publicly available by LEVEL-5 through https://zukan.inazuma.jp/en/ and is provided here for educational and development purposes only.
+This is a fan-made, unofficial API for the Inazuma Eleven community.
+
+It is not affiliated with, endorsed by, or connected to LEVEL-5 in any way.
+
+All trademarks, images, and original content belong to their respective owners.
+
+The data used is publicly available and sourced from:
+https://zukan.inazuma.jp/en/
+
+This project is intended for educational and development purposes only.
+
+Follow the development on X: @inazumaAPI
